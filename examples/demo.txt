@@ -1,0 +1,5 @@
+# Try it: make demo
+fix login bug :: ./examples/fake_agent.sh 1
+write tests   :: i=0; while [ $i -lt 90 ]; do i=$((i+1)); echo "test $i of 90 passed"; sleep 1; done
+build         :: echo "compiling..."; sleep 4; echo "error: missing semicolon"; exit 2
+lint          :: sleep 2; echo "no problems found"

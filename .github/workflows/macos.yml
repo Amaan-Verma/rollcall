@@ -1,0 +1,13 @@
+# Started by hand from the Actions tab, because free Mac machines are often
+# unavailable and a job that never starts is reported as a failure.
+name: macos
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make
+      - run: make test
